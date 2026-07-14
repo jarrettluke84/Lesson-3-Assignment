@@ -7,39 +7,38 @@
     <title>Our Website</title>
     
     <style>
-        /* CSS reset & base accessibility rules */
-        * {
+         {
             box-sizing: border-box;
         }
 
         body {
-            /* Large, clear, highly legible sans-serif font */
+            
             font-family: Calibri, Arial, Helvetica, sans-serif; 
-            font-size: 1.3rem; /* Scaled up default size (approx. 21px) */
+            font-size: 1.3rem; 
             line-height: 1.6;
-            color: #121212; /* High contrast but avoids pure #000 harshness */
+            color: #121212; 
             background-color: #fafafa;
             margin: 0;
             padding: 0;
         }
 
-        /* Container to keep content readable and centered */
+        
         .container {
             max-width: 850px;
             margin: 0 auto;
             padding: 30px 20px;
         }
 
-        /* Semantic Layout Components */
+        
         header {
-            border-bottom: 5px solid #003c71; /* Clear visual divider */
+            border-bottom: 5px solid #003c71; 
             padding-bottom: 25px;
             margin-bottom: 35px;
         }
 
         h1 {
             font-size: 2.6rem;
-            color: #003c71; /* High contrast, authoritative blue */
+            color: #003c71; 
             margin: 0 0 15px 0;
         }
 
@@ -49,10 +48,10 @@
             margin-top: 40px;
             margin-bottom: 15px;
             border-left: 5px solid #003c71;
-            padding-left: 12px; /* Visual anchor for readers tracking down the page */
+            padding-left: 12px; 
         }
 
-        /* Navigation redesign: Turn tiny, cluttered text links into large touch targets */
+       
         nav {
             margin-top: 20px;
         }
@@ -60,7 +59,7 @@
         .nav-list {
             display: flex;
             flex-wrap: wrap;
-            gap: 15px; /* Ample spacing so items are easy to select */
+            gap: 15px; 
             padding: 0;
             margin: 0;
             list-style: none;
@@ -80,17 +79,17 @@
             min-width: 120px;
         }
 
-        /* High visual feedback for interactive states */
+        
         .nav-link:hover, 
         .nav-link:focus {
             background-color: #002244;
             color: #ffffff;
             text-decoration: underline;
-            border: 2px solid #ffcc00; /* Distinct focus indicator */
+            border: 2px solid #ffcc00; 
             outline: none;
         }
 
-        /* Text layout adjustments */
+        
         p {
             margin-top: 0;
             margin-bottom: 20px;
@@ -105,7 +104,6 @@
             margin-bottom: 12px;
         }
 
-        /* Card container style to group and emphasize contact information */
         .contact-card {
             background-color: #f0f4f8;
             border: 2px solid #003c71;
